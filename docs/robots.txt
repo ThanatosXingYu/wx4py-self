@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://thanatosxingyu.github.io/wx4py-self/sitemap.xml
